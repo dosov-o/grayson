@@ -1,0 +1,111 @@
+@media (max-width: 1200px) {
+    .commerce__cards,
+    .custom__cards {
+        max-width: 540px;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 0 auto;
+    }
+
+    .custom__cards{
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    .nav{
+        flex-direction: column;
+        padding: 20px 0;
+        gap: 15px;
+    }
+
+    .nav__list{
+        order: 1;
+        padding: 0;
+    }
+    .footer__items{
+        max-width: 300px;
+        width: 100%;
+    }
+    .footer__items:last-child{
+        max-width: 300px;
+        width: 100%;
+    }
+    .footer__inner{
+        flex-wrap: wrap-reverse;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header__content{
+        height: 600px;
+    }
+    .header__subtitle{
+        font-size: 42px;
+    }
+    .collection__inner,
+    .footer__list{
+        align-items: center;
+    }
+    .footer__inner,
+    .footer__payments{
+        justify-content: center;
+    }
+    .footer__items:last-child,
+    .footer__title{
+        text-align: center;
+    }
+    .width{
+        width: 90px;
+    }
+}
+
+@media (max-width: 576px) {
+    .nav__list {
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 10px;
+        column-gap: 20px;
+        margin-top: 10px;
+    }
+
+    .nav__list li:nth-child(3) {
+        order: 1;
+    }
+    .header__subtitle{
+        font-size: 24px;
+    }
+    .header__title{
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+    .header__btn{
+        padding: 15px 20px;
+    }
+    .commerce__cards,
+    .custom__cards {
+        justify-content: center;
+    }
+    .title{
+        font-size: 36px;
+    }
+    .commerce__cards_info {
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 375px) {
+    .header__subtitle{
+        padding: 15px 25px;
+    }
+    .title{
+        font-size: 31px;
+    }
+    .commerce__text,
+    .custom__text{
+        font-size: 14px;
+    }
+}
+
